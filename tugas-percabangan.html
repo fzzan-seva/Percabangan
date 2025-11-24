@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugasku</title>
+</head>
+<body>
+    <script>
+        let nilai = prompt
+        if (isNaN(nilai)) {
+            document.writeln("input tidak valid, masukan angka!");
+        } else {
+            const bataslulus = 70;
+            let status = ""
+            let kategori = ""
+
+            if (nilai >= bataslulus) {
+                status = "lulus";
+            } else {
+                status = "tidak lulus";
+            }
+
+            if (nilai >= 85) {
+                kategori = "A";
+            } else if (nilai >= 75) {
+                kategori = "B";
+            } else if (nilai >= 65) {
+                kategori = "C";
+            } else {
+                kategori = "D";
+            }
+
+            document.writeln("nilai anda: " + nilai + "<br>");
+            document.writeln("status: " + status + "<br>");
+            document.writeln("kategori nilai: " + kategori);
+        }
+    </script>
+</body>
+</html>
